@@ -31,6 +31,25 @@
 - C Programming Basics – Simplilearn
 - AI Tools Workshop – be10x
 
+- ## 🏆 My Certifications
+
+### 1. C Programming Complete Guide – Unstop
+<img src="unstop.png.png" width="400">
+
+### 2. C Programming Basics – Simplilearn
+<img src="Simplilearn.png.png" width="400">
+
+### 3. AI Tools Workshop – be10x
+<img src="be10x.png.png" width="400">
+
+### 4. SkillQuest AI
+<img src="Skillquest-AI.png" width="400">
+
+## 🚀 My Projects
+
+Coming Soon — Building exciting projects!
+
+
 🎯 Goals
 
 - Build real-world projects.
