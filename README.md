@@ -50,14 +50,16 @@
 
 ## 🚀 My Projects
 
-
 ### 1. Basic Calculator
 A simple calculator project that performs basic arithmetic operations (addition, subtraction, multiplication, division).
 
 **Tech Used:** C Programming
 
-▶️ [Watch Demo Video](Basic_Calculator_project.mp4)
-
+<p>
+  <img src="calc1.png" width="250">
+  <img src="calc2.png" width="250">
+  
+</p>
 
 🎯 Goals
 
