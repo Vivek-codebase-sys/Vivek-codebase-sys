@@ -45,6 +45,9 @@
 ### 4. SkillQuest AI
 <img src="Skillquest-AI.png" width="400">
 
+### 5. Introduction to C++ – Simplilearn SkillUP
+<img src="simplilearn_C++.png" width="400">
+
 ## 🚀 My Projects
 
 Coming Soon — Building exciting projects!
