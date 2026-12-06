@@ -50,7 +50,6 @@
 
 ## 🚀 My Projects
 
-## 🚀 My Projects
 
 ### 1. Basic Calculator
 A simple calculator project that performs basic arithmetic operations (addition, subtraction, multiplication, division).
