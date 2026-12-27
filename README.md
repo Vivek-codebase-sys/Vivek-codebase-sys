@@ -48,6 +48,9 @@
 ### 5. Introduction to C++ – Simplilearn SkillUP
 <img src="simplilearn_c%2B%2B.png" width="400">
 
+### 6. HTML with AI – Unstop
+<img src="html-ai-certificate.png" width="400">
+
 ## 🚀 My Projects
 
 ### 1. Basic Calculator
