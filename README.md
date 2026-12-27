@@ -30,6 +30,9 @@
 - C Programming Complete Guide – Unstop
 - C Programming Basics – Simplilearn
 - AI Tools Workshop – be10x
+- SkillQuest: Generative AI Literacy – Simplilearn SkillUP
+- Introduction to C++ – Simplilearn SkillUP
+- HTML with AI – Unstop
 
 - ## 🏆 My Certifications
 
